@@ -20,4 +20,8 @@ public class Student {
                 + ", 이름: " + name
                 + ", 점수: " + score;
     }
+
+    public String getName() {
+        return name;
+    }
 }
