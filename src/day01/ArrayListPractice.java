@@ -9,11 +9,11 @@ public class ArrayListPractice {
         ArrayList<Student> students = new ArrayList<>();
 
         // 2. Student 객체 5개 추가
-        students.add(new Student("2026002", "이가경", 90));
-        students.add(new Student("2026003", "김태웅", 87));
-        students.add(new Student("2026004", "홍석원", 79));
-        students.add(new Student("2026005", "하나코", 65));
-        students.add(new Student("2026001", "이애영", 80));
+        students.add(new Student("2026001", "이가경", 90));
+        students.add(new Student("2026002", "김태웅", 87));
+        students.add(new Student("2026003", "홍석원", 79));
+        students.add(new Student("2026004", "하나코", 65));
+        students.add(new Student("2026005", "이애영", 80));
         
         // 3. 학생 수 출력
         System.out.println(students.size());
