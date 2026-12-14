@@ -11,6 +11,10 @@ public class Student extends Person {
         this.score = score;
     }
 
+    public String getStudentId() {
+        return studentId;
+    }
+
     public int getScore(){
         return score;
     }
