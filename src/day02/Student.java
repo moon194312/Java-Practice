@@ -8,7 +8,7 @@ public class Student extends Person {
     public Student(String name, String studentId, int score) {
         super(name);
         this.studentId = studentId;
-        this.score = score;
+        setScore(score);
     }
 
     public String getStudentId() {
@@ -17,5 +17,12 @@ public class Student extends Person {
 
     public int getScore(){
         return score;
+    }
+
+    public void setScore(int score) {
+        if (score < 0 || score > 100) {
+            throw new IllegalArgumentException("점수는 0~100 사이여야 합니다.");
+        }
+        this.score = score;
     }
 }
