@@ -88,6 +88,31 @@ public class StudentManager {
 
                 case 4:
                     System.out.println("학생 삭제");
+
+                    System.out.println("삭제할 학번: ");
+                    String deleteId = sc.next();
+
+                    Student deleteStudent = null;
+                    for (Student student : students) {
+                        if (student.getStudentId().equals(deleteId)) {
+                            deleteStudent = student;
+                        }
+                    }
+                    if (deleteStudent != null) {
+                        System.out.println("== 삭제할 학생 ==");
+                        System.out.println("이름: " + deleteStudent.getName());
+                        System.out.println("학번: " + deleteStudent.getStudentId());
+                        System.out.println("해당 학생을 삭제하시겠습니까? (Y/N)");
+                        String answer = sc.next();
+                        if ("Y".equalsIgnoreCase(answer)) {
+                            students.remove(deleteStudent);
+                            System.out.println("학생이 삭제 되었습니다.");
+                        } else {
+                            System.out.println("학생 삭제를 취소했습니다.");
+                        }
+                    } else {
+                        System.out.println("해당 학생을 찾지 못했습니다.");
+                    }   
                     break;
 
                 case 5:
