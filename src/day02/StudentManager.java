@@ -51,24 +51,39 @@ public class StudentManager {
                     break;
 
                 case 2:
-                    System.out.println("학생 목록 조회");
+                    System.out.println("학생 목록 조회");       
 
-                    /*
                     if (students.isEmpty()) {
                         System.out.println("등록된 학생이 없습니다.");
                     } else {
-                        for (Student : students) {
-                            students.getName();
-
+                        System.out.println("===== 학생 목록 =====");
+                        for (Student student : students) {
+                            System.out.println("이름: " + student.getName());
+                            System.out.println("학번: " + student.getStudentId());
+                            System.out.println("점수: " + student.getScore());
+                            System.out.println("--------------------");
                         }
-
                     }
-                    */
-                   
                     break;
 
                 case 3:
                     System.out.println("학생 검색");
+
+                    System.out.println("검색할 학번: ");
+                    String searchId = sc.next();
+                    boolean found = false;
+
+                    for (Student student : students) {
+                        if (student.getStudentId().equals(searchId)) {
+                            found = true;
+                            System.out.println("이름: " + student.getName());
+                            System.out.println("학번: " + student.getStudentId());
+                            System.out.println("점수: " + student.getScore());
+                        }
+                    }
+                    if (!found) {
+                        System.out.println("해당 학생을 찾을 수 없습니다.");
+                    }
                     break;
 
                 case 4:
