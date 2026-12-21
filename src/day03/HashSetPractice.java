@@ -1,4 +1,4 @@
-package src.day03;
+package day03;
 import java.util.HashSet;
 
 public class HashSetPractice {
