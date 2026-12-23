@@ -4,13 +4,13 @@ import java.util.ArrayList;
 import java.util.Collections;
 
 
-class Student implements Comparable<Student> {
+class ComparableStudent implements Comparable<ComparableStudent> {
     
     private String name;
     private int score;
 
     // TODO 1. 생성자 작성
-    public Student(String name, int score) {
+    public ComparableStudent(String name, int score) {
         this.name = name;
         this.score = score;
     }
@@ -18,7 +18,7 @@ class Student implements Comparable<Student> {
     // TODO 2. compareTo() 작성
     // 점수 기준 오름차순 정렬
     @Override
-    public int compareTo(Student other) {
+    public int compareTo(ComparableStudent other) {
         return Integer.compare(this.score, other.score);
     }
 
@@ -41,11 +41,11 @@ public class ComparablePractice {
     
     public static void main(String[] args) {
         
-        ArrayList<Student> students = new ArrayList<>();
+        ArrayList<ComparableStudent> students = new ArrayList<>();
 
-        students.add(new Student("철수", 80));
-        students.add(new Student("영희", 95));
-        students.add(new Student("민수", 70));
+        students.add(new ComparableStudent("철수", 80));
+        students.add(new ComparableStudent("영희", 95));
+        students.add(new ComparableStudent("민수", 70));
 
         // TODO 4. 학생 정렬
         Collections.sort(students);
@@ -62,7 +62,7 @@ public class ComparablePractice {
 
 
         // TODO 5. 학생 정보 출력
-        for (Student student : students) {
+        for (ComparableStudent student : students) {
             System.out.println(student.getStudentInfo());
         }
     }

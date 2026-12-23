@@ -13,11 +13,9 @@ ComparablePractice.java
 - compareTo() 메서드
   반환값의 부호에 따라 정렬 순서를 결정
 
-
-
-
 ComparatorPractice.java	
-- Comparator	
+- Comparator: 별도 객체에 정렬 기준 정의, 다양한 정렬 기준
+- compare() 메서드
 
 SortCodingTest.java
 - 정렬 코딩 테스트
