@@ -51,5 +51,20 @@ public class MultiSortPractice {
                 student.getName() + ": " + student.getScore()
             );
         }
+
+        // TODO 3. 점수 내림차순, 점수가 같으면 나이 오름차순 정렬
+        students.sort(
+            Comparator.comparingInt(MultiSortStudent::getScore)
+            .reversed()
+            .thenComparingInt(MultiSortStudent::getAge)
+        );
+
+        for(MultiSortStudent student : students) {
+            System.out.println(
+                "이름: " + student.getName() + 
+                ", 점수: " + student.getScore() +
+                ", 나이: " + student.getAge()
+            );
+        }
     }
 }
